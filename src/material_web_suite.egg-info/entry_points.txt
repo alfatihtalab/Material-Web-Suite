@@ -1,0 +1,2 @@
+[console_scripts]
+material-web = material_web_suite.cli:main

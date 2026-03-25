@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% import "components/sections.html" as ui %}
+
+{% block content %}
+<section class="hero hero-product">
+  <div class="container hero-grid">
+    <div>
+      {{ ui.badge(page.meta.eyebrow) }}
+      <h1>{{ page.title }}</h1>
+      <p class="hero-copy">{{ page.description }}</p>
+      {{ ui.buttons(page.meta.actions) }}
+    </div>
+    <div class="product-mosaic surface-card">
+      <div class="mosaic-lg"></div>
+      <div class="mosaic-sm"></div>
+      <div class="mosaic-sm"></div>
+      <div class="mosaic-wide"></div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container section-header">
+    <h2>Everything a modern product site needs</h2>
+    <p>{{ page.meta.feature_intro }}</p>
+  </div>
+  <div class="container">
+    {{ ui.feature_grid(page.meta.features) }}
+  </div>
+</section>
+<section class="section surface-subtle">
+  <article class="container prose surface-card page-shell">
+    {{ page.html_body | safe }}
+  </article>
+</section>
+{% endblock %}

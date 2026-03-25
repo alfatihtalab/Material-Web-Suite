@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build beautiful websites with a Material-inspired system · Material Web Suite</title>
+  <meta name="description" content="Launch elegant product and marketing websites with a static Python workflow and a premium default theme.">
+  <link rel="stylesheet" href="/assets/styles/main.css">
+  <script defer src="/assets/scripts/main.js"></script>
+</head>
+<body class="theme-material accent-indigo template-home-material">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Material Web Suite home">
+        <span class="brand-mark"></span>
+        <span>
+          <strong>Material Web</strong>
+          <small>Website starter inspired by Material polish</small>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="/" class="nav-link is-active">Home</a>
+          <a href="/product/" class="nav-link">Product</a>
+          <a href="/pricing/" class="nav-link">Pricing</a>
+          <a href="/company/" class="nav-link">Company</a>
+          <a href="/launch/" class="nav-link">Launch</a>
+          <a href="/about/" class="nav-link">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" type="button" data-open-search aria-label="Open search">⌕</button>
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+        <button class="menu-button" type="button" data-mobile-toggle aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" data-mobile-nav>
+      <div class="container mobile-nav-inner">
+          <a href="/" class="mobile-link is-active">Home</a>
+          <a href="/product/" class="mobile-link">Product</a>
+          <a href="/pricing/" class="mobile-link">Pricing</a>
+          <a href="/company/" class="mobile-link">Company</a>
+          <a href="/launch/" class="mobile-link">Launch</a>
+          <a href="/about/" class="mobile-link">About</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="search-overlay" data-search-overlay hidden>
+    <div class="search-panel container">
+      <div class="search-box">
+        <input type="search" placeholder="Search pages, content, sections..." data-search-input>
+        <button class="icon-button" type="button" data-close-search aria-label="Close search">✕</button>
+      </div>
+      <div class="search-results" data-search-results></div>
+    </div>
+  </div>
+
+  <main>
+<section class="hero hero-material">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Website framework</span>
+      <h1>Build polished marketing websites with the clarity of Material design.</h1>
+      <p class="hero-copy">A reusable static-site repository for product pages, pricing, launch websites, portfolios, and company sites. It borrows the rhythm and confidence of the Material for MkDocs landing experience, but it is designed for websites instead of documentation.</p>
+      <div class="button-row">
+    <a href="/product/" class="button button-primary">Explore templates</a>
+    <a href="/pricing/" class="button button-secondary">View pricing layout</a>
+  </div>
+<p class="microcopy">Includes responsive templates, theme toggle, local search, and a Python CLI for build and serve.</p>    </div>
+    <div class="hero-visual">
+      <div class="window shell">
+        <div class="window-toolbar">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="hero-demo-grid">
+          <aside class="demo-sidebar">
+            <div class="demo-line long"></div>
+            <div class="demo-line"></div>
+            <div class="demo-line"></div>
+            <div class="demo-line short"></div>
+          </aside>
+          <section class="demo-content">
+            <div class="glass-card tall"></div>
+            <div class="glass-card"></div>
+            <div class="glass-card"></div>
+          </section>
+        </div>
+      </div>
+      <div class="floating-orb orb-a"></div>
+      <div class="floating-orb orb-b"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="logo-cloud">
+  <div class="logo-pill">Launch faster</div>
+  <div class="logo-pill">SEO-ready pages</div>
+  <div class="logo-pill">Reusable sections</div>
+  <div class="logo-pill">Jinja templates</div>
+  <div class="logo-pill">Markdown content</div>
+  <div class="logo-pill">Static output</div>
+</div>
+  </div>
+</section>
+
+<section class="section surface-subtle">
+  <div class="container section-header center">
+    <span class="eyebrow">Designed for modern sites</span>
+    <h2>Production-friendly defaults with strong UI foundations</h2>
+    <p>Every template is built around readable hierarchy, clear CTAs, generous spacing, and component reuse so teams can move quickly without sacrificing visual quality.</p>
+  </div>
+  <div class="container">
+    <div class="feature-grid">
+  <article class="feature-card surface-card">
+    <div class="feature-icon">◫</div>
+    <h3>Template packs</h3>
+    <p>Home, product, pricing, company, and content-page templates that can be mixed and customized.</p>
+  </article>
+  <article class="feature-card surface-card">
+    <div class="feature-icon">✧</div>
+    <h3>Better UX defaults</h3>
+    <p>Sticky navigation, theme mode, polished cards, clear content rhythm, and responsive layouts out of the box.</p>
+  </article>
+  <article class="feature-card surface-card">
+    <div class="feature-icon">◎</div>
+    <h3>Python-first workflow</h3>
+    <p>Simple build and serve commands, typed models, clean folder structure, and minimal dependencies.</p>
+  </article>
+</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split-showcase">
+    <div>
+      <span class="eyebrow">Build system</span>
+      <h2>Start from content, scale with components</h2>
+      <p>Use Markdown for content, YAML for page metadata, and Jinja for layout composition. This keeps editing easy for teams while preserving full design flexibility.</p>
+      <ul class="step-list">
+        <li>
+          <strong>Choose a template</strong>
+          <span>Select a homepage or page template based on the type of website you want to launch.</span>
+        </li>
+        <li>
+          <strong>Update page metadata</strong>
+          <span>Configure heroes, cards, CTAs, pricing tables, and supporting sections with front matter.</span>
+        </li>
+        <li>
+          <strong>Build and ship</strong>
+          <span>Generate clean static HTML, CSS, JavaScript, and search assets for local or hosted deployment.</span>
+        </li>
+      </ul>
+    </div>
+    <div class="surface-card dashboard-preview">
+      <div class="dashboard-row">
+        <div class="mini-chart"></div>
+        <div class="mini-panel"></div>
+      </div>
+      <div class="dashboard-row three">
+        <div class="mini-panel"></div>
+        <div class="mini-panel"></div>
+        <div class="mini-panel"></div>
+      </div>
+      <div class="dashboard-row list">
+        <div class="mini-line"></div>
+        <div class="mini-line short"></div>
+        <div class="mini-line"></div>
+        <div class="mini-line short"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section surface-subtle">
+  <div class="container section-header center">
+    <span class="eyebrow">Outcomes</span>
+    <h2>Focus on readability, conversion, and maintainability</h2>
+  </div>
+  <div class="container">
+    <div class="stat-grid">
+  <article class="stat-card surface-card">
+    <strong>5+</strong>
+    <span>starter page templates</span>
+  </article>
+  <article class="stat-card surface-card">
+    <strong>20+</strong>
+    <span>reusable section patterns</span>
+  </article>
+  <article class="stat-card surface-card">
+    <strong>100%</strong>
+    <span>static, portable output</span>
+  </article>
+  <article class="stat-card surface-card">
+    <strong>&lt; 1 min</strong>
+    <span>local setup time</span>
+  </article>
+</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container section-header center">
+    <span class="eyebrow">Teams love clarity</span>
+    <h2>Designed to look custom without starting from zero</h2>
+  </div>
+  <div class="container">
+    <div class="testimonial-grid">
+  <article class="testimonial surface-card">
+    <p>“We wanted the calm, premium feel of the Material homepage, but for a software product site. This gives us exactly that baseline.”</p>
+    <div class="testimonial-meta">
+      <strong>Amina Khalid</strong>
+      <span>Product designer</span>
+    </div>
+  </article>
+  <article class="testimonial surface-card">
+    <p>“The Python workflow is easy to own, and the templates are clean enough that customization feels straightforward.”</p>
+    <div class="testimonial-meta">
+      <strong>Omar Rahman</strong>
+      <span>Front-end engineer</span>
+    </div>
+  </article>
+  <article class="testimonial surface-card">
+    <p>“The landing page finally feels intentional instead of generic. It is fast, readable, and easy to extend.”</p>
+    <div class="testimonial-meta">
+      <strong>Sara Lim</strong>
+      <span>Founder</span>
+    </div>
+  </article>
+</div>
+  </div>
+</section>
+
+<section class="section cta-section">
+  <div class="container cta-card">
+    <div>
+      <span class="eyebrow">Ready to build</span>
+      <h2>Start with the default Material-inspired template or switch to a specialized page pack.</h2>
+      <p>Use the default homepage for a premium product launch, then expand with pricing, company, and content pages as your site grows.</p>
+    </div>
+    <div class="button-row">
+    <a href="/product/" class="button button-primary">Open product template</a>
+    <a href="/about/" class="button button-ghost">Read the guide</a>
+  </div>
+  </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-mark"></span>
+          <span>
+            <strong>Material Web Suite</strong>
+            <small>A Python-powered static site generator for premium marketing and product websites.</small>
+          </span>
+        </div>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul class="footer-links">
+          <li><a href="/product/">Overview</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="/about/">About</a></li>
+          <li><a href="/company/">Team</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul class="footer-links">
+          <li><a href="/about/">Guide</a></li>
+          <li><a href="/launch/">Launch template</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>Built with Material Web Suite.</span>
+      <span>© 2026 Material Web Suite</span>
+    </div>
+  </footer>
+</body>
+</html>

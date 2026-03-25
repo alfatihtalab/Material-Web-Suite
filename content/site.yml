@@ -1,0 +1,43 @@
+site_name: Material Web Suite
+site_tagline: Website starter inspired by Material polish
+site_description: A Python-powered static site generator for premium marketing and product websites.
+site_url: http://127.0.0.1:8000
+theme:
+  name: material
+  accent: indigo
+  logo_text: Material Web
+  announcement: New starter templates added for product, company, pricing, and launch pages.
+  enable_search: true
+  enable_theme_toggle: true
+nav:
+  - title: Home
+    url: /
+  - title: Product
+    url: /product/
+  - title: Pricing
+    url: /pricing/
+  - title: Company
+    url: /company/
+  - title: Launch
+    url: /launch/
+  - title: About
+    url: /about/
+footer_columns:
+  - title: Product
+    links:
+      - label: Overview
+        url: /product/
+      - label: Pricing
+        url: /pricing/
+  - title: Company
+    links:
+      - label: About
+        url: /about/
+      - label: Team
+        url: /company/
+  - title: Resources
+    links:
+      - label: Guide
+        url: /about/
+      - label: Launch template
+        url: /launch/

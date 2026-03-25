@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% import "components/sections.html" as ui %}
+
+{% block content %}
+<section class="page-hero">
+  <div class="container page-hero-inner center narrow">
+    {{ ui.badge(page.meta.eyebrow) }}
+    <h1>{{ page.title }}</h1>
+    <p>{{ page.description }}</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container split-showcase">
+    <div class="surface-card info-panel">
+      <h2>{{ page.meta.story.title }}</h2>
+      <p>{{ page.meta.story.body }}</p>
+    </div>
+    <div class="surface-card info-panel">
+      <h2>{{ page.meta.values.title }}</h2>
+      <ul class="check-list">
+        {% for item in page.meta.values['items'] %}
+        <li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="section surface-subtle">
+  <article class="container prose surface-card page-shell">
+    {{ page.html_body | safe }}
+  </article>
+</section>
+{% endblock %}

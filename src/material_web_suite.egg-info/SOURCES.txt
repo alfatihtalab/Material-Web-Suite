@@ -1,0 +1,15 @@
+LICENSE
+README.md
+pyproject.toml
+src/material_web_suite/__init__.py
+src/material_web_suite/builder.py
+src/material_web_suite/cli.py
+src/material_web_suite/config.py
+src/material_web_suite/models.py
+src/material_web_suite/py.typed
+src/material_web_suite.egg-info/PKG-INFO
+src/material_web_suite.egg-info/SOURCES.txt
+src/material_web_suite.egg-info/dependency_links.txt
+src/material_web_suite.egg-info/entry_points.txt
+src/material_web_suite.egg-info/requires.txt
+src/material_web_suite.egg-info/top_level.txt

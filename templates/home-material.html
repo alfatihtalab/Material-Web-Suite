@@ -1,0 +1,121 @@
+{% extends "base.html" %}
+{% import "components/sections.html" as ui %}
+
+{% block content %}
+<section class="hero hero-material">
+  <div class="container hero-grid">
+    <div>
+      {{ ui.badge(page.meta.hero.eyebrow) }}
+      <h1>{{ page.meta.hero.title }}</h1>
+      <p class="hero-copy">{{ page.meta.hero.body }}</p>
+      {{ ui.buttons(page.meta.hero.actions) }}
+      {% if page.meta.hero.note %}<p class="microcopy">{{ page.meta.hero.note }}</p>{% endif %}
+    </div>
+    <div class="hero-visual">
+      <div class="window shell">
+        <div class="window-toolbar">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="hero-demo-grid">
+          <aside class="demo-sidebar">
+            <div class="demo-line long"></div>
+            <div class="demo-line"></div>
+            <div class="demo-line"></div>
+            <div class="demo-line short"></div>
+          </aside>
+          <section class="demo-content">
+            <div class="glass-card tall"></div>
+            <div class="glass-card"></div>
+            <div class="glass-card"></div>
+          </section>
+        </div>
+      </div>
+      <div class="floating-orb orb-a"></div>
+      <div class="floating-orb orb-b"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {{ ui.logo_cloud(page.meta.logo_cloud) }}
+  </div>
+</section>
+
+<section class="section surface-subtle">
+  <div class="container section-header center">
+    {{ ui.badge(page.meta.features.eyebrow) }}
+    <h2>{{ page.meta.features.title }}</h2>
+    <p>{{ page.meta.features.body }}</p>
+  </div>
+  <div class="container">
+    {{ ui.feature_grid(page.meta.features['items']) }}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split-showcase">
+    <div>
+      {{ ui.badge(page.meta.workflow.eyebrow) }}
+      <h2>{{ page.meta.workflow.title }}</h2>
+      <p>{{ page.meta.workflow.body }}</p>
+      <ul class="step-list">
+      {% for item in page.meta.workflow['steps'] %}
+        <li>
+          <strong>{{ item.title }}</strong>
+          <span>{{ item.body }}</span>
+        </li>
+      {% endfor %}
+      </ul>
+    </div>
+    <div class="surface-card dashboard-preview">
+      <div class="dashboard-row">
+        <div class="mini-chart"></div>
+        <div class="mini-panel"></div>
+      </div>
+      <div class="dashboard-row three">
+        <div class="mini-panel"></div>
+        <div class="mini-panel"></div>
+        <div class="mini-panel"></div>
+      </div>
+      <div class="dashboard-row list">
+        <div class="mini-line"></div>
+        <div class="mini-line short"></div>
+        <div class="mini-line"></div>
+        <div class="mini-line short"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section surface-subtle">
+  <div class="container section-header center">
+    {{ ui.badge(page.meta.metrics.eyebrow) }}
+    <h2>{{ page.meta.metrics.title }}</h2>
+  </div>
+  <div class="container">
+    {{ ui.stat_grid(page.meta.metrics['items']) }}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container section-header center">
+    {{ ui.badge(page.meta.testimonials.eyebrow) }}
+    <h2>{{ page.meta.testimonials.title }}</h2>
+  </div>
+  <div class="container">
+    {{ ui.testimonials(page.meta.testimonials['items']) }}
+  </div>
+</section>
+
+<section class="section cta-section">
+  <div class="container cta-card">
+    <div>
+      {{ ui.badge(page.meta.cta.eyebrow) }}
+      <h2>{{ page.meta.cta.title }}</h2>
+      <p>{{ page.meta.cta.body }}</p>
+    </div>
+    {{ ui.buttons(page.meta.cta.actions) }}
+  </div>
+</section>
+{% endblock %}

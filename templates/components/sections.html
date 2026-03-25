@@ -1,0 +1,77 @@
+{% macro badge(text) -%}
+<span class="eyebrow">{{ text }}</span>
+{%- endmacro %}
+
+{% macro buttons(items) -%}
+  <div class="button-row">
+  {% for button in items %}
+    <a href="{{ button.url }}" class="button {% if button.variant == 'secondary' %}button-secondary{% elif button.variant == 'ghost' %}button-ghost{% else %}button-primary{% endif %}">{{ button.label }}</a>
+  {% endfor %}
+  </div>
+{%- endmacro %}
+
+{% macro stat_grid(items) -%}
+<div class="stat-grid">
+  {% for item in items %}
+  <article class="stat-card surface-card">
+    <strong>{{ item.value }}</strong>
+    <span>{{ item.label }}</span>
+  </article>
+  {% endfor %}
+</div>
+{%- endmacro %}
+
+{% macro feature_grid(items) -%}
+<div class="feature-grid">
+  {% for item in items %}
+  <article class="feature-card surface-card">
+    <div class="feature-icon">{{ item.icon or '✦' }}</div>
+    <h3>{{ item.title }}</h3>
+    <p>{{ item.body }}</p>
+  </article>
+  {% endfor %}
+</div>
+{%- endmacro %}
+
+{% macro logo_cloud(items) -%}
+<div class="logo-cloud">
+  {% for item in items %}
+  <div class="logo-pill">{{ item }}</div>
+  {% endfor %}
+</div>
+{%- endmacro %}
+
+{% macro pricing_grid(items) -%}
+<div class="pricing-grid">
+  {% for item in items %}
+  <article class="pricing-card surface-card{% if item.highlight %} highlight{% endif %}">
+    <div class="pricing-head">
+      <span class="eyebrow">{{ item.label }}</span>
+      <h3>{{ item.name }}</h3>
+      <div class="price">{{ item.price }}</div>
+      <p>{{ item.description }}</p>
+    </div>
+    <ul class="check-list">
+      {% for feature in item.features %}
+      <li>{{ feature }}</li>
+      {% endfor %}
+    </ul>
+    <a href="{{ item.url }}" class="button {% if item.highlight %}button-primary{% else %}button-secondary{% endif %}">{{ item.cta }}</a>
+  </article>
+  {% endfor %}
+</div>
+{%- endmacro %}
+
+{% macro testimonials(items) -%}
+<div class="testimonial-grid">
+  {% for item in items %}
+  <article class="testimonial surface-card">
+    <p>“{{ item.quote }}”</p>
+    <div class="testimonial-meta">
+      <strong>{{ item.name }}</strong>
+      <span>{{ item.role }}</span>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{%- endmacro %}

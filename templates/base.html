@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.site_name }}</title>
+  <meta name="description" content="{{ page.description or site.site_description }}">
+  <link rel="stylesheet" href="/assets/styles/main.css">
+  <script defer src="/assets/scripts/main.js"></script>
+</head>
+<body class="theme-{{ site.theme.name }} accent-{{ site.theme.accent }} template-{{ page.template|replace('.html', '') }}">
+  {% if site.theme.announcement and page.meta.get('show_announcement', True) %}
+  <div class="announcement-bar">
+    <div class="container announcement-inner">{{ site.theme.announcement }}</div>
+  </div>
+  {% endif %}
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="{{ site.site_name }} home">
+        <span class="brand-mark"></span>
+        <span>
+          <strong>{{ site.theme.logo_text }}</strong>
+          <small>{{ site.site_tagline }}</small>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        {% for item in navigation %}
+          <a href="{{ item.url }}" class="nav-link{% if active_url == item.url %} is-active{% endif %}">{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+      <div class="header-actions">
+        {% if site.theme.enable_search %}
+        <button class="icon-button" type="button" data-open-search aria-label="Open search">⌕</button>
+        {% endif %}
+        {% if site.theme.enable_theme_toggle %}
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Toggle theme">◐</button>
+        {% endif %}
+        <button class="menu-button" type="button" data-mobile-toggle aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" data-mobile-nav>
+      <div class="container mobile-nav-inner">
+        {% for item in navigation %}
+          <a href="{{ item.url }}" class="mobile-link{% if active_url == item.url %} is-active{% endif %}">{{ item.title }}</a>
+        {% endfor %}
+      </div>
+    </div>
+  </header>
+
+  {% if site.theme.enable_search %}
+  <div class="search-overlay" data-search-overlay hidden>
+    <div class="search-panel container">
+      <div class="search-box">
+        <input type="search" placeholder="Search pages, content, sections..." data-search-input>
+        <button class="icon-button" type="button" data-close-search aria-label="Close search">✕</button>
+      </div>
+      <div class="search-results" data-search-results></div>
+    </div>
+  </div>
+  {% endif %}
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-mark"></span>
+          <span>
+            <strong>{{ site.site_name }}</strong>
+            <small>{{ site.site_description }}</small>
+          </span>
+        </div>
+      </div>
+      {% for column in site.footer_columns %}
+      <div>
+        <h4>{{ column.title }}</h4>
+        <ul class="footer-links">
+          {% for link in column.links %}
+          <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="container footer-bottom">
+      <span>Built with Material Web Suite.</span>
+      <span>© {{ year }} {{ site.site_name }}</span>
+    </div>
+  </footer>
+</body>
+</html>

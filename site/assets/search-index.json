@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Guide and customization notes",
+    "url": "/about/",
+    "description": "How to use, customize, and extend this repository.",
+    "content": "Guide and customization notes How to use, customize, and extend this repository. ## Folder structure\n\n- `content/` stores site configuration and Markdown pages.\n- `templates/` stores Jinja layouts.\n- `assets/` stores static CSS, JavaScript, and media.\n- `site/` is generated output.\n- `src/material_web_suite/` contains the Python CLI and builder.\n\n## Commands\n\n```bash\nmaterial-web build\nmaterial-web serve\n```\n\n## Template strategy\n\nThe default homepage is intentionally close in spirit to the Material for MkDocs landing-page feel: strong navigation, premium hero treatment, polished cards, and a calm visual system. It is still a website framework, not a documentation theme.\n\n## Extension ideas\n\n- Add a `page-contact.html` template with a split layout.\n- Add a `page-studio.html` template for agencies.\n- Add alternate color schemes in `main.css`.\n- Add a page generator command that scaffolds a new Markdown file."
+  },
+  {
+    "title": "Company template",
+    "url": "/company/",
+    "description": "A company and story template for teams that want a stronger brand presence than a basic about page.",
+    "content": "Company template A company and story template for teams that want a stronger brand presence than a basic about page. ## What makes this better than a plain about page?\n\nA good company page should not read like a dense essay. This template creates breathing room between ideas and makes it easier to surface trust signals.\n\n## Suggested additions\n\n- add a team member grid,\n- add a timeline,\n- include press logos or customer credibility,\n- place a final CTA that points to contact or careers."
+  },
+  {
+    "title": "Build beautiful websites with a Material-inspired system",
+    "url": "/",
+    "description": "Launch elegant product and marketing websites with a static Python workflow and a premium default theme.",
+    "content": "Build beautiful websites with a Material-inspired system Launch elegant product and marketing websites with a static Python workflow and a premium default theme."
+  },
+  {
+    "title": "Launch campaign template",
+    "url": "/launch/",
+    "description": "A focused page layout for launches, waitlists, feature announcements, and temporary campaign websites.",
+    "content": "Launch campaign template A focused page layout for launches, waitlists, feature announcements, and temporary campaign websites. ## Campaign template notes\n\nThis template is intentionally simpler than the default homepage. It is useful for feature announcements, launch microsites, or event registration pages where clarity matters more than depth."
+  },
+  {
+    "title": "Pricing template",
+    "url": "/pricing/",
+    "description": "A ready-made pricing layout with comparison-friendly cards and supporting content.",
+    "content": "Pricing template A ready-made pricing layout with comparison-friendly cards and supporting content. ## Pricing notes\n\nThis page is intentionally structured for clarity:\n\n1. three-card comparison for quick decision-making,\n2. strong emphasis on the recommended option,\n3. support text below the cards for objections and details.\n\nYou can duplicate this template and create annual pricing, feature comparison, or enterprise pages."
+  },
+  {
+    "title": "Product template",
+    "url": "/product/",
+    "description": "A product-focused page layout for software, SaaS, apps, and studio websites.",
+    "content": "Product template A product-focused page layout for software, SaaS, apps, and studio websites. ## Why this template exists\n\nMost static starters either look too plain or force a JavaScript-heavy stack. This template keeps the workflow simple while still delivering a polished marketing result.\n\n## Best-practice choices\n\n- Clear visual hierarchy from eyebrow to CTA.\n- Consistent spacing scale.\n- Reusable cards and section patterns.\n- Responsive content blocks that remain readable on smaller screens.\n- Static output that works well for hosting and preview flows."
+  }
+]
